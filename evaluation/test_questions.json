@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is fever?",
+    "expected_category": "fever",
+    "expected_source_keywords": ["fever"]
+  },
+  {
+    "question": "How is diabetes managed?",
+    "expected_category": "diabetes",
+    "expected_source_keywords": ["diabetes"]
+  },
+  {
+    "question": "What is sepsis?",
+    "expected_category": "sepsis",
+    "expected_source_keywords": ["sepsis"]
+  },
+  {
+    "question": "How can hypertension be prevented?",
+    "expected_category": "hypertension",
+    "expected_source_keywords": ["hypertension"]
+  },
+  {
+    "question": "What are infectious diseases?",
+    "expected_category": "infectious",
+    "expected_source_keywords": ["infectious"]
+  }
+]
